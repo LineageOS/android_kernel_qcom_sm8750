@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8b57511b_7120a259",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-13T04:50:28Z",
+      "side": 1,
+      "message": "Conflict resolutions look correct, haven\u0027t verified on device though",
+      "revId": "42d54cdf64eaeeb64e1d2887e14253a9a5f0efd0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
